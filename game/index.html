@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tide Vault — burn the lamp, or feel in the dark</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="app" aria-label="The Tide Vault: an escape room game in one flooded lighthouse keeper's room. Every search costs tide ticks as the water rises; dark places force a choice between burning lamp oil to search fast or feeling in the dark slowly. Open a 4-digit keypad drawer, a 3-turn rotary safe dial, and a two-key powered tide door, using clues hidden in plain sight, across 21 hotspots, 24 log fragments, 12 items and 4 endings.">
+  <section id="room-wrap">
+    <div id="room"></div>
+    <div id="room-caption">THE KEEPER'S ROOM · ONE ROOM · THE SEA OUTSIDE, RISING</div>
+  </section>
+  <aside id="panel">
+    <h1>THE TIDE VAULT</h1>
+    <p class="pitch">Burn the lamp, or feel in the dark — every search is that choice, priced in rising water.</p>
+    <div class="gauge"><label>TIDE — ticks before the room floods</label>
+      <div class="bar"><div id="tide-fill"></div></div>
+      <div class="gauge-nums"><span>🌊 <b id="tide-num">36</b> ticks</span><span id="oil-num"></span><span>Moves <b id="moves-num">0</b></span><span>📜 <b id="frag-num">0/24</b></span></div>
+    </div>
+    <h2>INVENTORY</h2>
+    <div id="inv"></div>
+    <h2>THE ROOM SAYS</h2>
+    <div id="log" aria-live="polite"></div>
+    <div class="btn-row">
+      <button id="btn-howto">? HOW TO PLAY (H)</button>
+      <button id="btn-collection">COLLECTION (C)</button>
+      <button id="btn-restart">↻ RESTART</button>
+      <button id="btn-mute">🔊</button>
+    </div>
+    <p class="locks-line">LOCKS — I: keypad drawer · II: moon safe dial · III: two keys + power + code</p>
+  </aside>
+</main>
+<div id="modal-wrap"><div id="modal" role="dialog" aria-modal="true"></div></div>
+<p id="status" role="status" aria-live="polite" class="sr"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
